@@ -1,9 +1,8 @@
-```markdown
-# getSize Command
+## getSize Command
 
-A simple command to display the 10 largest files in the current directory.
+Display the 10 largest files in a directory.
 
-## Installation
+### Installation
 
 1. Download the script:
 ```bash
@@ -20,13 +19,13 @@ chmod +x getSize.sh
 sudo mv getSize.sh /usr/local/bin/getSize
 ```
 
-## Usage
+4. Use
 
 ```bash
 getSize
 ```
 
-## Example Output
+### Example Output
 
 ```
 1.2G        ./large-file.zip
